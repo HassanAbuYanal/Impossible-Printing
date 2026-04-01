@@ -33,7 +33,7 @@ const Home = () => {
       addressBtn: 'العنوان',
       directContact: 'تواصل مباشرة عبر واتساب',
       orderForm: 'اطلب المستحيل',
-      name: 'اسمك الكريم',
+      name: 'اسمك',
       phone: 'رقم الهاتف',
       serviceType: 'اختر الخدمة',
       projectDetails: 'وصف المشروع والتفاصيل...',
